@@ -67,8 +67,8 @@ Sistema em desenvolvimento para RPPS.
 
 ## 📚 Atualmente estudando
 
-- Spring Boot
-- APIs REST
+- Next.Js
+- Tailwind
 - Docker
 - Testes
 - Cibersegurança
